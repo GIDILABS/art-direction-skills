@@ -1,0 +1,18 @@
+{
+  "name": "art-direction-skills",
+  "version": "1.0.0",
+  "description": "Free art direction skills for AI image and video: five looks and two director skills by Ponce de León Studio",
+  "author": {
+    "name": "Ponce de León Studio",
+    "url": "https://poncedeleon.studio"
+  },
+  "skills": [
+    "./skills/clinical-editorial",
+    "./skills/tableau",
+    "./skills/imax-cinema",
+    "./skills/athletic-film-editorial",
+    "./skills/experimental-packshot",
+    "./skills/image-director",
+    "./skills/video-director"
+  ]
+}

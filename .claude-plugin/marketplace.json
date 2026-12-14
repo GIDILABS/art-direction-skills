@@ -1,0 +1,15 @@
+{
+  "name": "art-direction-skills",
+  "owner": {
+    "name": "Ponce de León Studio",
+    "url": "https://poncedeleon.studio"
+  },
+  "description": "Free art direction skills for AI image and video",
+  "plugins": [
+    {
+      "name": "art-direction-skills",
+      "source": "./",
+      "description": "Five looks and two director skills"
+    }
+  ]
+}
