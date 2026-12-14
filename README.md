@@ -59,6 +59,11 @@ Or copy single folders from [`skills`](skills) into `~/.claude/skills/`.
 2. **One series, one camera body.** Change the lens, never the body, inside a set.
 3. **Say what the subject is doing.** A verb and an energy, never "confident" or "elegant".
 
-Made at [Ponce de León Studio](https://poncedeleon.studio). Follow [@poncedeleon.studio](https://instagram.com/poncedeleon.studio) for new looks.
+<a href="https://instagram.com/poncedeleon.studio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.png">
+  <img src="assets/footer-light.png" alt="Made at Ponce de León Studio. Follow @poncedeleon.studio for new looks." width="100%">
+</picture>
+</a>
 
 Free for personal and commercial work. See [LICENSE.md](LICENSE.md).
